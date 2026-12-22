@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 330,
       "digest": null,
-      "download_count": 113,
+      "download_count": 117,
       "created_at": "2023-09-25T20:07:47Z",
       "updated_at": "2023-09-25T20:07:47Z",
       "browser_download_url": "https://github.com/carvel-dev/kwt/releases/download/v0.0.8/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 35352928,
       "digest": null,
-      "download_count": 3519,
+      "download_count": 3520,
       "created_at": "2023-09-25T20:07:43Z",
       "updated_at": "2023-09-25T20:07:45Z",
       "browser_download_url": "https://github.com/carvel-dev/kwt/releases/download/v0.0.8/kwt-darwin-amd64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 34870066,
       "digest": null,
-      "download_count": 568,
+      "download_count": 569,
       "created_at": "2023-09-25T20:07:45Z",
       "updated_at": "2023-09-25T20:07:46Z",
       "browser_download_url": "https://github.com/carvel-dev/kwt/releases/download/v0.0.8/kwt-darwin-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 35588336,
       "digest": null,
-      "download_count": 1642438,
+      "download_count": 1643579,
       "created_at": "2023-09-25T20:07:43Z",
       "updated_at": "2023-09-25T20:07:45Z",
       "browser_download_url": "https://github.com/carvel-dev/kwt/releases/download/v0.0.8/kwt-linux-amd64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 34382049,
       "digest": null,
-      "download_count": 509,
+      "download_count": 512,
       "created_at": "2023-09-25T20:07:45Z",
       "updated_at": "2023-09-25T20:07:47Z",
       "browser_download_url": "https://github.com/carvel-dev/kwt/releases/download/v0.0.8/kwt-linux-arm64"
